@@ -1,0 +1,7 @@
+{
+  "nicknames.midnightconfig.title":"Nicknames",
+  "nicknames.midnightconfig.showColor": "Allow Name Colors",
+  "nicknames.midnightconfig.showColor.tooltip": "Allows for your name to have a hex color code.",
+  "nicknames.midnightconfig.maxNick": "Max Nickname Length",
+  "nicknames.midnightconfig.maxNick.tooltip": "Sets the max length allowed for a nickname"
+}
